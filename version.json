@@ -1,8 +1,8 @@
 {
-    "versionCode":  30,
-    "versionName":  "1.12.5",
-    "notes":  "In-app updates, MtnPowder snow in search, 25 more resorts",
-    "apk":  "Horizon-Weather-1.12.5.apk",
-    "sha256":  "1ad3198a8614bcef917af159fd9daf2c28ed24460b3189105ac8f33b208f47ae",
-    "size":  23916436
+    "versionCode":  31,
+    "versionName":  "1.12.6",
+    "notes":  "Repairs itself: automatic retries, dead cams replaced, old snow reports hidden",
+    "apk":  "Horizon-Weather-1.12.6.apk",
+    "sha256":  "a9b174f327aa3748c8745230071c0ddd05741443a0d59b73fbbef15890fcfb96",
+    "size":  23949232
 }
