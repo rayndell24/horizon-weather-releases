@@ -1,3 +1,3 @@
 # Horizon Weather
 
-App files for Horizon Weather's in-app updates. Latest: **1.12.7**.
+App files for Horizon Weather's in-app updates. Latest: **1.13.0**.

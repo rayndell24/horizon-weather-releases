@@ -1,8 +1,8 @@
 {
-    "versionCode":  32,
-    "versionName":  "1.12.7",
-    "notes":  "More accurate hourly snow, correct hours when offline, ended alerts removed, less battery use",
-    "apk":  "Horizon-Weather-1.12.7.apk",
-    "sha256":  "ab2107fb0b1a740853d290546a3aa8b26eec96b42cbea39a4d76526d58fbb051",
-    "size":  23965616
+    "versionCode":  33,
+    "versionName":  "1.13.0",
+    "notes":  "New: snow and storm alerts. Turn them on in Locations \u003e Snow \u0026 Storm Alerts to hear about big snow days (3, 6 or 12 inches), weather warnings and winter storm watches. App updates also retry when the download server is busy.",
+    "apk":  "Horizon-Weather-1.13.0.apk",
+    "sha256":  "dd239168332fbc0b38c3c819cc8653068bc0550e0c7f7c3eb9956c0c25b1be94",
+    "size":  23999108
 }
