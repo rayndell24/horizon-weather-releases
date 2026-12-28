@@ -1,8 +1,8 @@
 {
-    "versionCode":  31,
-    "versionName":  "1.12.6",
-    "notes":  "Repairs itself: automatic retries, dead cams replaced, old snow reports hidden",
-    "apk":  "Horizon-Weather-1.12.6.apk",
-    "sha256":  "a9b174f327aa3748c8745230071c0ddd05741443a0d59b73fbbef15890fcfb96",
-    "size":  23949232
+    "versionCode":  32,
+    "versionName":  "1.12.7",
+    "notes":  "More accurate hourly snow, correct hours when offline, ended alerts removed, less battery use",
+    "apk":  "Horizon-Weather-1.12.7.apk",
+    "sha256":  "ab2107fb0b1a740853d290546a3aa8b26eec96b42cbea39a4d76526d58fbb051",
+    "size":  23965616
 }
